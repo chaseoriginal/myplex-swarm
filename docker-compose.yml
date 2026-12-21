@@ -28,7 +28,7 @@
 # exist on this swarm, and NPM proxies straight to the host port.
 services:
   plex:
-    image: lscr.io/linuxserver/plex:1.43.6.11212-fa660d0cd-ls339
+    image: lscr.io/linuxserver/plex:latest@sha256:67a0607a3f48c68bc88d6be7973b23cda4ee83abea72b62e9a234c9e14d6b0df
     environment:
       - TZ=America/Chicago
       - PUID=1000
